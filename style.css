@@ -15,13 +15,13 @@ h1 { margin: 0 0 14px; color: #9a382e; font-size: 64px; }
 .music #music-toggle[aria-pressed="true"] { background-color: #a7473a; color: #fff7e7; }
 
 #feed-intro { height: 310vh; }
-.feed-scene { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.feed-scene { position: sticky; top: 0 !important; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .feed-phone { width: 245px; max-width: 68vw; height: 68vh; max-height: 490px; padding: 9px; border: 2px solid #403333; border-radius: 28px; background: #f7d6cb; box-shadow: 4px 5px #ead0b4; }
 .feed-screen { position: relative; height: 100%; overflow: hidden; border-radius: 19px; background: #e9b4b5; }
 .feed-top { position: absolute; top: 10px; left: 12px; right: 12px; z-index: 1; display: flex; justify-content: space-between; color: #48322c; font-size: 17px; }
 #feed-badge { padding: 1px 8px; border-radius: 20px; background: #a7473a; color: #fff7e7; }
 .feed-clips { height: 100%; }
-.feed-clip { position: relative; top: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.feed-clip { position: relative; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .feed-pink { background: #f2c7c1; }
 .feed-green { background: #d5dcc0; }
 .feed-gold { background: #f4d8a0; }
@@ -42,7 +42,7 @@ h1 { margin: 0 0 14px; color: #9a382e; font-size: 64px; }
 .map-water { position: relative; background: #e0ebdf; border: 2px solid #617a6d; border-radius: 24px 19px 27px 18px; }
 .atlas-fish { position: absolute; bottom: 3%; right: 4%; width: 17%; }
 .map-pin { position: absolute; font-size: 16px; line-height: 1; color: #592f2d; background: #fff7e7; padding: 4px 6px; border-radius: 9px; border: 1px solid #c99481; }
-.map-pin::before { content: "•"; color: #a7473a; margin-right: 4px; }
+.map-pin::before { content: "â€¢"; color: #a7473a; margin-right: 4px; }
 .map-pin.canada { left: 22%; top: 15%; }
 .map-pin.chile { left: 32%; top: 74%; }
 .map-pin.scotland { right: 52%; top: 24%; }
