@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What’s for Lunch?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="top">
+  <div class="music" aria-label="Music controls">
+    <button id="music-toggle" type="button" aria-label="Background music" aria-pressed="false" title="Play or pause · what the bunny doin by shushubobo">♪</button>
+    <button id="volume-down" type="button" aria-label="Volume down" title="Volume down">−</button>
+    <button id="volume-up" type="button" aria-label="Volume up" title="Volume up">+</button>
+  </div>
+  <audio id="music" autoplay loop preload="auto">
+    <source src="audio/BunnyTheme.wav" type="audio/wav">
+  </audio>
+  <section id="feed-intro" aria-label="A short video feed">
+    <div class="feed-scene" id="feed-scene">
+      <div class="feed-phone">
+        <div class="feed-screen">
+          <div class="feed-top"><span>For You</span><span id="feed-badge" aria-label="New alerts">1</span></div>
+          <div class="feed-clips" id="feed-clips">
+            <article class="feed-clip feed-pink">
+              <p class="feed-caption">Lunch in 15 seconds</p>
+              <img src="images/RiceBowl.png" alt="">
+              <p class="feed-subtitle">I was just looking for lunch.</p>
+            </article>
+            <article class="feed-clip feed-green">
+              <p class="feed-caption">Everyone is making this roll</p>
+              <img src="images/salmonPiece.png" alt="">
+              <p class="feed-subtitle">Save this for later.</p>
+            </article>
+            <article class="feed-clip feed-gold">
+              <p class="feed-caption">Wait. You’re doing it wrong.</p>
+              <img src="images/tinyBell.png" alt="">
+              <p class="feed-subtitle">New comment · New reply · New video</p>
+            </article>
+            <article class="feed-clip feed-purple">
+              <p class="feed-caption">Just one more</p>
+              <img src="images/pinkBubble.png" alt="">
+              <p class="feed-subtitle">What was I looking for again?</p>
+            </article>
+          </div>
+          <span class="feed-actions" aria-hidden="true">♥<br>···<br>↗</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="story-panel">
+    <p>I’m getting hungry. How about some lunch?</p>
+  </section>
+  <header id="lunch-title" class="story-panel cover">
+    <h1>What's for lunch?</h1>
+    <p class="scroll-cue">Scroll to begin ↓</p>
+  </header>
+  <section class="story-panel">
+    <p>Let’s keep it simple.</p>
+  </section>
+  <section class="story-panel">
+    <p>How about sushi?</p>
+  </section>
+  <section class="story-panel salmon-map-scene" aria-labelledby="map-title">
+    <h2 id="map-title">Where might our salmon come from?</h2>
+    <p class="research-copy">Farmed Atlantic salmon is raised in places as far apart as Canada, Chile, Scotland, and Norway.</p>
+    <figure class="salmon-atlas">
+      <div class="map-water">
+        <canvas id="salmon-map" width="640" height="260" aria-hidden="true"></canvas>
+        <img class="atlas-fish" src="images/salmonPiece.png" alt="">
+        <span class="map-pin canada">Canada</span>
+        <span class="map-pin chile">Chile</span>
+        <span class="map-pin scotland">Scotland</span>
+        <span class="map-pin norway">Norway</span>
+      </div>
+    </figure>
+  </section>
+  <section id="salmon-intro" aria-labelledby="salmon-title">
+    <div class="salmon-scene" id="salmon-scene">
+      <h2 id="salmon-title">How do I pick a good piece of salmon?</h2>
+      <p id="salmon-description" class="salmon-description">Salmon is soft and buttery, and cucumber adds a bit of crunch. The pink fish also stands out against the white rice and dark nori.</p>
+      <div id="salmon-counter" class="salmon-counter">
+        <a id="pick-salmon" href="#day-1" aria-label="Pick the salmon and start Day 1">
+          <img src="images/salmonPiece.png" alt="">
+        </a>
+        <div id="salmon-labels"></div>
+      </div>
+      <p id="salmon-cue" class="salmon-cue" aria-live="polite">Scroll to find out ↓</p>
+      <p class="salmon-pick-instruction">Click the salmon to start making sushi.</p>
+    </div>
+  </section>
+  <section class="day-scene" id="day-1">
+    <header class="story-panel day-title"><h2>Day 1</h2></header>
+    <div id="kitchen-1">
+      <div id="kitchen">
+        <div class="board" id="board">
+          <canvas id="sushi" width="920" height="392" aria-label="Sushi preparation board"></canvas>
+          <div id="word-layer" aria-hidden="true"></div>
+        </div>
+        <section class="controls" aria-label="Game controls">
+          <p id="hint">How about some rice?</p>
+          <div id="roll-progress" role="progressbar" aria-label="Rolling progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="roll-fill"></div>
+          </div>
+          <audio id="rice-sound" preload="auto" src="audio/popRice.wav"></audio>
+          <div id="base-palette" class="palette">
+            <button id="base-choice" type="button" class="sticker-choice chosen" aria-pressed="true"></button>
+          </div>
+          <audio id="sauce-sound" preload="auto" src="audio/drip.wav"></audio>
+          <div id="sauces" class="palette">
+            <button id="mayo" type="button">Mayonnaise</button>
+            <button id="ketchup" type="button">Ketchup</button>
+            <button id="mustard" type="button">Mustard</button>
+          </div>
+          <audio id="filling-sound" preload="auto" src="audio/littlePlop.wav"></audio>
+          <div id="ingredients" class="palette">
+            <button id="tamago" type="button">Tamago</button>
+            <button id="cucumber" type="button">Cucumber</button>
+            <button id="salmon" type="button">Salmon</button>
+            <button id="extra-1" type="button" style="display: none"></button>
+            <button id="extra-2" type="button" style="display: none"></button>
+            <button id="extra-3" type="button" style="display: none"></button>
+          </div>
+          <button id="action" type="button">Done</button>
+          <audio id="roll-sound" preload="auto" src="audio/mat.wav"></audio>
+          <button id="roll-small" type="button">Roll the sushi</button>
+        </section>
+      </div>
+    </div>
+  </section>
+  <audio id="finished-sound" preload="auto" src="audio/allDone.wav"></audio>
+  <section class="day-scene" id="day-2">
+    <header class="story-panel day-title"><h2>Day 2</h2></header>
+    <div id="kitchen-2"></div>
+  </section>
+  <section class="day-scene" id="day-3">
+    <header class="story-panel day-title"><h2>Day 3</h2></header>
+    <div id="kitchen-3"></div>
+  </section>
+  <section id="ending" class="story-panel ending-panel">
+    <p>You ate up all that information.</p>
+    <p>Are you still hungry?</p>
+    <div class="research-card">
+      <div class="research-text">
+        <h2>When information gets harder to digest</h2>
+        <p class="research-copy">Information overload is what happens when there’s too much to take in at once. Even something simple, like picking lunch, can start to feel like work.</p>
+        <p class="research-copy">In a 2016 survey of 1,520 U.S. adults, people were more likely to find keeping track of information stressful if they felt institutions asked them to gather too much of it.</p>
+      </div>
+      <figure class="overload-chart">
+        <figcaption>Who found keeping track of information stressful?</figcaption>
+        <div class="chart-row">
+          <div class="chart-label">Felt institutions asked them to gather too much information <strong>56%</strong></div>
+          <div class="chart-track" aria-hidden="true"><div class="chart-fill chart-pink" style="width: 56%"></div></div>
+        </div>
+        <div class="chart-row">
+          <div class="chart-label">Other respondents <strong>30%</strong></div>
+          <div class="chart-track" aria-hidden="true"><div class="chart-fill chart-mint" style="width: 30%"></div></div>
+        </div>
+        <div class="chart-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
+      </figure>
+    </div>
+    <a id="restart" href="#top">Start over</a>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
