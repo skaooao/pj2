@@ -15,7 +15,7 @@ h1 { margin: 0 0 14px; color: #9a382e; font-size: 64px; }
 .music #music-toggle[aria-pressed="true"] { background-color: #a7473a; color: #fff7e7; }
 
 #feed-intro { height: 310vh; }
-.feed-scene { position: relative; top: 0; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.feed-scene { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .feed-phone { width: 245px; max-width: 68vw; height: 68vh; max-height: 490px; padding: 9px; border: 2px solid #403333; border-radius: 28px; background: #f7d6cb; box-shadow: 4px 5px #ead0b4; }
 .feed-screen { position: relative; height: 100%; overflow: hidden; border-radius: 19px; background: #e9b4b5; }
 .feed-top { position: absolute; top: 10px; left: 12px; right: 12px; z-index: 1; display: flex; justify-content: space-between; color: #48322c; font-size: 17px; }
@@ -49,7 +49,7 @@ h1 { margin: 0 0 14px; color: #9a382e; font-size: 64px; }
 .map-pin.norway { left: 54%; top: 7%; }
 
 #salmon-intro { min-height: 175vh; }
-.salmon-scene { position: relative; top: 0; min-height: 88vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.salmon-scene { position: sticky; top: 0; min-height: 88vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .salmon-scene h2 { color: #9a382e; font-size: 32px; }
 .salmon-counter { position: relative; width: 100%; max-width: 680px; height: 310px; }
 #pick-salmon { display: block; position: absolute; top: 50%; left: 50%; width: 43%; max-width: 235px; transform: translate(-50%, -50%); transition: transform .18s; }
