@@ -68,10 +68,8 @@ function scrollFeed() {
   if (progress < 0) progress = 0;
   if (progress > 1) progress = 1;
   const position = progress * (alertCounts.length - 1);
-  const cardOffset = (-100 * position) + '%';
-  if (feedClips.style.top !== cardOffset) feedClips.style.top = cardOffset;
-  const alerts = String(alertCounts[Math.floor(position + .5)]);
-  if (feedBadge.textContent !== alerts) feedBadge.textContent = alerts;
+  feedClips.style.transform = 'translateY(' + (-100 * position) + '%)';
+feedBadge.textContent = alertCounts[Math.floor(position + .5)];
 
 window.addEventListener('scroll', scrollFeed);
 window.addEventListener('resize', scrollFeed);
