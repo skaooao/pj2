@@ -48,8 +48,8 @@ music.addEventListener('pause', function () {
 });
 
 const feedIntro = document.getElementById('feed-intro');
-const feedClips = document.getElementById('feed-clips');
 const feedScene = document.getElementById('feed-scene');
+const feedClips = document.getElementById('feed-clips');
 const feedBadge = document.getElementById('feed-badge');
 const alertCounts = [1, 4, 12, 27];
 
@@ -64,13 +64,15 @@ function moveScene(scene, bounds) {
 function scrollFeed() {
   const bounds = feedIntro.getBoundingClientRect();
   moveScene(feedScene, bounds);
+  const distance = bounds.height - window.innerHeight;
   if (distance <= 0) return;
   let progress = -bounds.top / distance;
   if (progress < 0) progress = 0;
   if (progress > 1) progress = 1;
   const position = progress * (alertCounts.length - 1);
   feedClips.style.transform = 'translateY(' + (-100 * position) + '%)';
-feedBadge.textContent = alertCounts[Math.floor(position + .5)];
+  feedBadge.textContent = alertCounts[Math.floor(position + .5)];
+}
 
 window.addEventListener('scroll', scrollFeed);
 window.addEventListener('resize', scrollFeed);
