@@ -49,6 +49,7 @@ music.addEventListener('pause', function () {
 
 const feedIntro = document.getElementById('feed-intro');
 const feedClips = document.getElementById('feed-clips');
+const feedScene = document.getElementById('feed-scene');
 const feedBadge = document.getElementById('feed-badge');
 const alertCounts = [1, 4, 12, 27];
 
